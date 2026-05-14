@@ -1,0 +1,48 @@
+.header {
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 0px;
+}
+
+.redmarker{
+    width: 300px;
+    height: 30px;
+    margin: 10px;
+    background: linear-gradient(rgb(88, 59, 23), rgb(232, 103, 140), rgb(158, 4, 4));
+    box-shadow: 0 0 20px 0 rgba(83, 14, 14, 0.8);
+}
+
+.greenmarker {
+    width: 300px;
+    height: 30px;
+    margin: 10px;
+    background: linear-gradient(rgb(122, 74, 14), rgb(245, 62, 113), rgb(162, 27, 27));
+    box-shadow: 0 0 20px 0 rgba(83, 14, 14, 0.8);
+}
+
+.bluemarker {
+    width: 300px;
+    height: 30px;
+    margin: 10px;
+    background: linear-gradient(rgb(122, 74, 14), rgb(245, 62, 113), rgb(162, 27, 27));
+    box-shadow: 0 0 20px 0 rgba(83, 14, 14, 0.8);
+}
+.cap, .sleev{
+    display: inline-block;
+}
+.cap{
+    width: 70px;
+    height: 30px;
+}
+.sleev{
+    width: 180px;
+    height: 30px;
+    background-color: rgba(255, 255, 255, 0.5);
+    border-left: 10px double rgba(0, 0, 0, 0.75);
+}

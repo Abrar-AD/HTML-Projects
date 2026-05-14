@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>html/css quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <img id="logo" alt="freeCodeCamp" src="https://cdn.freecodecamp.org/platform/universal/fcc_primary.svg">
+        <h1>html/css quiz</h1>
+        <nav>
+            <ul>
+                <li><a href="#">info</a></li>
+                <li><a href="#">html</a></li>
+                <li><a href="#">css</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="main">
+        <h2>student quiz</h2>
+        <form action="">
+            <label for="name">Name : </label>
+            <input type="text" id="name"><br>
+            <label for="email">Email : </label>
+            <input type="email" id="email"><br>
+            <label for="dob">Date of Birth : </label>
+            <input type="date" id="dob">
+        </form>
+        <div class="html-quiz">
+            <h2>html</h2>
+            <p>question #1</p>
+            <form action="">
+                <p>The legend element represents a caption for the content of its parent fieldset element</p>
+                <input type="radio" id="radio">
+                <label for="radio">true</label><br>
+                <input type="radio" id="radio">
+                <label for="radio">false</label>
+            </form>
+            <p>question #2</p>
+            <form action="">
+                <p>A label element nesting an input element is required to have a for attribute with the same
+                    value
+                    as the input's id</p>
+                <input type="radio" id="radio">
+                <label for="radio">true</label><br>
+                <input type="radio" id="radio">
+                <label for="radio">false</label>
+            </form>
+        </div>
+        <div class="css-quiz">
+            <h2>css</h2>
+            <form action="">
+                <p>Can the CSS margin property accept negative values?</p>
+                <select title="drop-down" name="drop-down" id="drop-dpwn">
+                    <option value="select an option">select an option</option>
+                    <option value="yes">yes</option>
+                    <option value="no">no</option>
+                </select>
+
+                <p>do you have any question?</p>
+                <textarea title="comment" name="comment" id="comment">ask your question or any comment...</textarea>
+
+                <button type="button" title="button">send</button>
+            </form>
+        </div>
+    </div>
+    <div class="footer">
+        <footer>
+            <a href="#">freeCodeCamp</a>
+            <p>San Francisco</p>
+            <p>California</p>
+            <p>USA</p>
+        </footer>
+    </div>
+</body>
+
+</html>

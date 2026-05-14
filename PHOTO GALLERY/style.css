@@ -1,0 +1,42 @@
+* {
+    box-sizing: border-box;
+  }
+  
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background: #f5f6f7;
+  }
+
+.header{
+    text-align: center;
+    padding: 35px;
+    font-family: sans-serif;
+    text-transform: uppercase;
+    background-color: black;
+    color: white;
+    position: sticky;
+    top: 0;
+}
+.partition{
+    border:4px solid #fdb347;
+    position: sticky;
+    top: 0;
+}
+.flex-gallery{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px auto 10px auto;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 16px;
+    max-width: 1400px;
+}
+img{
+    width: 100%;
+    max-width: 350px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}

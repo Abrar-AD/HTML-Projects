@@ -1,0 +1,70 @@
+
+body{
+    background-image: url(https://cdn.freecodecamp.org/curriculum/css-cafe/beans.jpg);
+    background-repeat: no-repeat;
+    background-size: cover; 
+    font-family: sans-serif;
+    padding: 20px;
+    background-attachment: fixed;
+}
+div.partition{
+    border: 2px solid brown;
+    margin: 11px;
+}
+h1, h2, pre, footer{
+    text-align: center;
+}
+table{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+td{
+    padding-right: 180px;
+    padding-left: 170px;
+    padding-top: 10px;
+    font-size: 18px;
+}
+img{
+    display:block;
+    margin: auto;
+}
+div.ccmenu{
+    background-color: rgb(199, 153, 92);
+    margin: auto;
+    max-width: 500px;
+}
+h1{
+    padding-top: 20px;
+}
+h1,h2{
+    font-weight: 900;
+    font-size: 30px;
+}
+footer{
+    padding-bottom: 25px;
+}
+a{
+    text-decoration: none;
+    color:black ;
+}
+a:active{
+color: white;
+}
+a:visited{
+color: red;
+}
+a:hover{
+color: brown;
+}
+pre{
+    font-style: italic;
+    font-size: 15px;
+}
+.t2 td{
+    padding-right: 170px;
+    padding-left: 160px;
+    padding-top: 10px;
+    font-size: 18px;
+}

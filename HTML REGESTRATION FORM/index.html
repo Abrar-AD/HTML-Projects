@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regestration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="header">
+        <h1>Regestration Form</h1>
+        <p>Please fill out this form with the required information</p>
+        <br>
+    </div>
+    <div class="form">
+        <div class="strech">
+
+            <form action="">
+                <label  class="max" for="First">Enter Your First Name : </label><br>
+                <input class="max color" type="text" id="First" name="First"><br>
+                <label class="max" for="Last">Enter Your Last Name : </label><br>
+                <input  class="max color"type="text" id="Last" name="Last"><br>
+                <label class="max" for="Email">Enter Your Email Name : </label><br>
+                <input class="max color" type="text" id="Email" name="Email"><br>
+                <label class="max" for="Password">Create a New Password: </label><br>
+                <input  class="max color"type="password" id="Password" name="Password">
+
+                <div class="partition"></div>
+                <legend>
+                    Account type (Required)
+                </legend>
+                <br>
+                <div class="radio">
+                    <input type="radio" id="account" name="radio" value="radio">
+                    <label for="account">Personal</label>
+                    <br>
+                    <br>
+                    <input type="radio" id="outdoor" name="radio" value="radio">
+                    <label for="outdoor">Buisness</label>
+                </div>
+                <br>
+                <br>
+                <div class="partition"></div>
+                <div class="footer">
+                    <label class="max" for="age">Input your age (years): </label><br>
+                    <input class="max color" type="text" id="age" name="age"><br>
+                    <label class="max" for="hear">How did you hear about us? : </label><br>
+                    <select class="max color" name="hear" id="hear">
+                        <option value="(select one)">select one</option>
+                        <option value="(free code camp news)">free code camp news</option>
+                        <option value="(free code camp forum)">free code camp forum</option>
+                        <option value="(select one)">freeabrarcodecamp youtube channel</option>
+                        <option value="(Other)">Other</option>
+                    </select><br>
+                    <p class="max">Provide a bio:</p>
+                    <textarea class="max color" name="messages" rows="10" cols="30"
+                        placeholder="I like coding on the beach..."></textarea>
+                    <br>
+                    <input type="checkbox" title="checkbox">
+                    <label for="checkbox" id="checkbox"> I accept the <a href="#">terms and conditions</a></label>
+
+                </div>
+                <br>
+                <button class="max" type="button">Submit</button>
+            </form>
+        </div>
+
+    </div>
+</body>
+
+</html>
